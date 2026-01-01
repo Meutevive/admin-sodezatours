@@ -1,1 +1,23 @@
 @import "tailwindcss";
+
+@theme {
+    --color-primary-sode: #0A6E8A;
+    --color-hover-sode: #1E88A8;
+    --color-secondary-sode: #DC2626;
+    --color-secondary-hover-sode: #B91C1C;
+    --color-third-sode: #F59E0B;
+    --color-third-hover-sode: #D97706;
+
+    /* Map Nuxt UI primary to our primary-sode */
+    --color-primary-50: color-mix(in srgb, var(--color-primary-sode) 5%, white);
+    --color-primary-100: color-mix(in srgb, var(--color-primary-sode) 10%, white);
+    --color-primary-200: color-mix(in srgb, var(--color-primary-sode) 30%, white);
+    --color-primary-300: color-mix(in srgb, var(--color-primary-sode) 50%, white);
+    --color-primary-400: color-mix(in srgb, var(--color-primary-sode) 70%, white);
+    --color-primary-500: var(--color-primary-sode);
+    --color-primary-600: var(--color-hover-sode);
+    --color-primary-700: color-mix(in srgb, var(--color-primary-sode) 80%, black);
+    --color-primary-800: color-mix(in srgb, var(--color-primary-sode) 90%, black);
+    --color-primary-900: color-mix(in srgb, var(--color-primary-sode) 95%, black);
+    --color-primary-950: color-mix(in srgb, var(--color-primary-sode) 98%, black);
+}
